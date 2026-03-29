@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #1E1E1E;
+    color: white;
+}
+
+/* CONTAINER CHUẨN FIGMA */
+.container {
+    width: 1440px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+header {
+    background: #2a2a2a;
+    padding: 10px 0;
+}
+
+.header-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* TITLE FULL NGANG */
+.title {
+    width: 100%;
+    background: #ddd;
+    color: black;
+    text-align: center;
+    padding: 20px 0;
+    margin: 30px 0;
+    font-size: 28px;
+}
+
+/* ẢNH */
+.banner-img {
+    width: 100%;
+    display: block;
+}
+
+/* BUTTON */
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+button {
+    padding: 12px 30px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-black {
+    background: black;
+    color: white;
+}
+
+.btn-white {
+    background: #ddd;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.stats div {
+    background: #ddd;
+    color: black;
+    padding: 15px 25px;
+    text-align: center;
+}
+
+/* SUB TITLE */
+.sub-title {
+    background: #ddd;
+    color: black;
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 30px 0;
+}
+
+/* PRODUCTS */
+.products {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.item {
+    width: 220px;
+    text-align: center;
+}
+
+.item img {
+    width: 100%;
+}
+
+.item p {
+    margin-top: 5px;
+    font-size: 13px;
+}
